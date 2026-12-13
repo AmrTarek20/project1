@@ -1,2 +1,4 @@
-// ضع هنا رابط الـ Web App الناتج من Google Apps Script
-window.API_URL='PASTE_YOUR_WEB_APP_URL_HERE';
+
+window.API_URL='https://script.google.com/macros/s/AKfycbx4hguLN_idPZT6YmvO-e3mLvd67GYLa_xdVpqfgda2pcJ1mSgQTB2u9ToiLondItjE4A/exec';
+
+
